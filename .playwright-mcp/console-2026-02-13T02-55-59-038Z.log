@@ -1,0 +1,2 @@
+[      77ms] ReferenceError: Cannot access 'paletteDefaults' before initialization
+    at http://localhost:8765/:1403:21
